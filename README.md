@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0875-koko-eating-bananas) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0542-01-matrix) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Manacher
 |  |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/1020-number-of-enclaves) |
@@ -504,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0994-rotting-oranges) |
