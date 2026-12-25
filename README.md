@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0451-sort-characters-by-frequency](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0743-network-delay-time) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -503,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -520,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0994-rotting-oranges](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0994-rotting-oranges) |
@@ -583,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -610,10 +614,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Bellman–Ford Algorithm
 |  |
