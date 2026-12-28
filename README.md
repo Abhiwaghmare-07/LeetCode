@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Trie
 |  |
 | ------- |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [2574-left-and-right-sum-differences](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/2574-left-and-right-sum-differences) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
