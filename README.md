@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0485-max-consecutive-ones](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0410-split-array-largest-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0542-01-matrix) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0078-subsets) |
+| [0494-target-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0494-target-sum) |
 ## Algorithm X
 |  |
 | ------- |
@@ -679,8 +682,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Abhiwaghmare-07/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
